@@ -3,14 +3,17 @@ on:
   pull_request:
   push:
     branches:
-    - master
-    - 'releases/*'
+    - trunk
+
+permissions:
+  contents: read
+
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-    - uses: actions/checkout@v1
-
-    - run: npm ci
-    - run: npm run build
-    - run: npm test
+    - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
+    - run: |
+        npm ci
+        npm run build
+        npm test
