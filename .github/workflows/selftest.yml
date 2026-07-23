@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Google Chat Notification
-        uses: atsign-company/google-chat-notification@2351a8ca7e5a1b242e037e212e2ba91a55a82d56 # v2.1.0
+        uses: atsign-company/google-chat-notification@eabf5fe0d5a6aa0915dffd284ed73a642653b06f # v2.1.0
         with:
           name: Self test of Google Chat Notification
           url: ${{ secrets.GOOGLE_CHAT_WEBHOOK }}
